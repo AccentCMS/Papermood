@@ -8,7 +8,7 @@
 # README.md for the full list.
 name: Papermood
 description: A fast, clean blog theme in the spirit of PaperMod - cards, dark mode, archives, search.
-version: "1.1.0"
+version: "1.1.1"
 author: Accent CMS
 license: MIT
 
@@ -24,7 +24,5 @@ styling:
     enabled: true
     load_paths:
       - css
-  utilities:
-    enabled: false
   processing:
     minify: true
